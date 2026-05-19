@@ -250,3 +250,33 @@ body {
 }
 
 .complete-msg.visible { visibility: visible; }
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 20px 0;
+  }
+
+  .selectors-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .main {
+    padding: 0 20px 32px;
+  }
+
+  .circle-wrap {
+    width: 240px;
+    height: 240px;
+    margin-bottom: 28px;
+  }
+
+  .phase-label  { font-size: 1.5rem; }
+  .phase-hint   { font-size: 0.8rem; }
+  .circle-cta   { font-size: 0.65rem; }
+  #play-icon    { font-size: 1.3rem; }
+}
