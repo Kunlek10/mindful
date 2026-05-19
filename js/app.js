@@ -14,14 +14,14 @@ const patSel      = document.getElementById('pattern-select');
   const dropdown = document.getElementById('music-dropdown');
   const label    = document.getElementById('music-label');
   dropdown.innerHTML = '';
-  let first = true;
   for (const [key, track] of Object.entries(MUSIC_REGISTRY)) {
     const opt = document.createElement('div');
-    opt.className   = 'select-option' + (first ? ' selected' : '');
+    const isDefault = key === musicKey;
+    opt.className   = 'select-option' + (isDefault ? ' selected' : '');
     opt.dataset.value = key;
     opt.textContent = track.label;
     dropdown.appendChild(opt);
-    if (first) { label.textContent = track.label; first = false; }
+    if (isDefault) label.textContent = track.label;
   }
 })();
 

@@ -17,7 +17,7 @@ const MUSIC_REGISTRY = {
 };
 
 // ── Shared music state ────────────────────────────────────────────────────
-let musicKey   = 'pentatonic';
+let musicKey   = 'omManiSolo';
 let musicTimer = null;
 let musicStep  = 0;
 let droneStops = [];
