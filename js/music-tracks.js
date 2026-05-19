@@ -6,6 +6,7 @@
 
 // ── Registry ─────────────────────────────────────────────────────────────
 const MUSIC_REGISTRY = {
+  none:          { label: 'No Music',             start: () => {}                              },
   pentatonic:    { label: 'Pentatonic',          start: () => startPentatonic()               },
   tibetan:       { label: 'Tibetan Bowls',        start: () => startTibetan()                  },
   rain:          { label: 'Forest Rain',          start: () => startRain()                     },

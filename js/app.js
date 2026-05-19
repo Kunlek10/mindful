@@ -26,6 +26,16 @@ const patSel      = document.getElementById('pattern-select');
 })();
 
 // ── Mode toggle ───────────────────────────────────────────────────────────
+function setMusicDropdown(key) {
+  const dropdown = document.getElementById('music-dropdown');
+  const label    = document.getElementById('music-label');
+  dropdown.querySelectorAll('.select-option').forEach(o => {
+    o.classList.toggle('selected', o.dataset.value === key);
+    if (o.dataset.value === key) label.textContent = o.textContent;
+  });
+  musicKey = key;
+}
+
 function setMode(m) {
   if (running) return;
   appMode = m;
@@ -37,6 +47,9 @@ function setMode(m) {
     totalSec = parseInt(
       document.querySelector('#duration-dropdown .select-option.selected')?.dataset.value || 180
     );
+    setMusicDropdown('omManiSolo');
+  } else {
+    setMusicDropdown('none');
   }
   resetUI();
   circleCta.textContent = m === 'meditate' ? 'tap to begin · 6 min' : 'tap when ready';
